@@ -64,7 +64,6 @@ in
   virtualisation.virtualbox.host.enable = true;
 
   services = {
-    xserver.videoDrivers = ["nvidia"];
     pulseaudio.enable = false;
     pipewire = {
       enable = true;
@@ -101,7 +100,6 @@ in
       enable = true;
       tunMode.enable = true;
     };
-    gamemode.enable = true;
     steam.enable = true;
   };
 
